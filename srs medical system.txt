@@ -1,0 +1,4 @@
+srs format for medical store system
+1. intorduction
+to create the online platform for purchasing medicine online
+2.product features
